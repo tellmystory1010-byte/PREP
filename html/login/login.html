@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>로그인 | PT면접 마스터 | PREP Training</title>
+  <link rel="stylesheet" href="/css/auth/auth.css"/>
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-top">
+        <h1>PT면접 마스터 | PREP Training</h1>
+        <p>PT면접을 위한 PREP(주장–이유–사례–마무리) 구조의 이해 및 훈련 프로그램</p>
+      </div>
+
+      <div class="auth-hero">
+        <img src="/assets/img/01.jpg" alt="login">
+      </div>
+
+      <div class="form">
+        <div class="row">
+          <label for="userId">ID</label>
+          <input id="userId" type="text" placeholder="4~12자 영문/숫자" autocomplete="username">
+        </div>
+        <div class="row">
+          <label for="pw">PW</label>
+          <input id="pw" type="password" placeholder="8~16자 (영문+숫자)" autocomplete="current-password">
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" type="button" onclick="handleLogin()">로그인</button>
+        </div>
+
+        <div id="msg" class="msg"></div>
+
+        <div class="help">
+          <button class="link-btn" type="button" onclick="handleFind()">아이디/비밀번호 찾기</button>
+          <button class="link-btn green" type="button" onclick="location.href='/html/join/join.html'">회원가입</button>
+        </div>
+
+        <div class="small-note">
+          * 본 사이트는 웹표준 기술(HTML/CSS/JavaScript) 학습용 과제입니다.<br/>
+          * 관리자 계정: admin / 1234**
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/auth/auth.js"></script>
+</body>
+</html>
